@@ -16,7 +16,9 @@ The reason INTEGRAT was created was to teach researchers how to read the robot m
 
 INTEGRAT teaches researchers how to answer the following critical "robot mind-reading" questions:
 
-[Is the data any good?](https://github.com/prof-nussbaum/INTEGRAT-reading-the-mind-of-the-AI-robot/wiki/Question:-IS-THE-FEATURE-EXTRACTION-ALGORITHM-GOOD-AND-CAN-THE-FEATURES-BE-USED-AS-A-CODEC%3F)
+[Is the data selected and are the extracted features any good?](https://github.com/prof-nussbaum/INTEGRAT-reading-the-mind-of-the-AI-robot/wiki/Question:-IS-THE-FEATURE-EXTRACTION-ALGORITHM-GOOD-AND-CAN-THE-FEATURES-BE-USED-AS-A-CODEC%3F)
+
+[Is the training set as a whole any good?](https://github.com/prof-nussbaum/INTEGRAT-reading-the-mind-of-the-AI-robot/wiki/Question:-IS-THE-TRAINING-DATA-GOOD-AND-CAN-THE-CLASSIFIER-BE-USED-AS-A-CODEC%3F)
 
 [The INTEGRAT Training Example - Phoneme Recognition](https://github.com/prof-nussbaum/INTEGRAT-reading-the-mind-of-the-AI-robot/wiki/THE-INTEGRAT-AI-PROBLEM-SET---PHONEME-RECOGNITION)
 
@@ -38,13 +40,6 @@ Independent Claims 1 and 6 - Provide a friendly user interface to present data s
 
 Independent Claims 13, 17, and 20 – Provide a mechanism whereby multiple “correct” decisions can be assigned to one data segment, as well as AI training algorithms to support this ambiguity. Finally, allow the AI robot to come up with a single “best” decision when presented with ambiguous data, while also alerting users to “second best” decisions, and so on.
 
-US Patent 5867816
-
-Question: WILL THE ROBOT FUNCTION JUST AS WELL WHEN THE DATA SEGMENTATION, FEATURE EXTRACTION, AND DECISION IDENTIFIER ARE FULLY AUTOMATED?
-
-The AI Robot is not useful if it requires a human expert to accompany the device when it is deployed in the field for day to day use. The robot must work on its own. Nevertheless, a quality assurance mechanism is required that makes the robot demonstrate it is working in “fully automatic” mode while a human expert grades it on the decisions the AI has made.
-
-Independent Claims 1, 11, and 29 – The human expert examines and modifies the segmentation, features, and decision identifications to improve automated functioning.
 
 I hope these methods will help to improve the understanding by individuals and society of the capabilities and societal implications of conventional and emerging technologies, including intelligent systems.
 
