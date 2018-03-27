@@ -14,13 +14,8 @@ If only we could read the robot mind.
 
 The reason INTEGRAT was created was to teach researchers how to read the robot mind, using a particular AI problem set most suited to to the task. Beyond this problem set, INTEGRAT allows researchers to learn these methods and perform hands-on laboratory experiments that are extensible to many AI applications. INTEGRAT is a teaching tool.
 
+[The INTEGRAT Training Example - Phoneme Recognition](https://github.com/prof-nussbaum/INTEGRAT-reading-the-mind-of-the-AI-robot/wiki/THE-INTEGRAT-AI-PROBLEM-SET---PHONEME-RECOGNITION)
 
-
-THE INTEGRAT SOFTWARE
-
-The INTEGRAT phoneme recognizer executable runs on Windows, and the source code is also provided. Simple example data is also provided. The example data can be used to train an artificial intelligence robot to recognize a set of four phonemes. The user can experiment with a variety of AI parameters, and work those parameters backwards to understand the internal workings of the automated classifier, reading the mind of the robot so to speak.
-
-Here is a YouTube demonstration...https://youtu.be/ElCA72b_jMM
 
 ADDITIONAL DETAILS
 
