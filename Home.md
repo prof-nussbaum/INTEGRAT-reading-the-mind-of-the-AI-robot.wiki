@@ -14,6 +14,10 @@ If only we could read the robot mind.
 
 The reason INTEGRAT was created was to teach researchers how to read the robot mind, using a particular AI problem set most suited to to the task. Beyond this problem set, INTEGRAT allows researchers to learn these methods and perform hands-on laboratory experiments that are extensible to many AI applications. INTEGRAT is a teaching tool.
 
+INTEGRAT teaches researchers how to answer the following critical "robot mind-reading" questions:
+
+[Is the data any good?](https://github.com/prof-nussbaum/INTEGRAT-reading-the-mind-of-the-AI-robot/wiki/Question:-IS-THE-FEATURE-EXTRACTION-ALGORITHM-GOOD-AND-CAN-THE-FEATURES-BE-USED-AS-A-CODEC%3F)
+
 [The INTEGRAT Training Example - Phoneme Recognition](https://github.com/prof-nussbaum/INTEGRAT-reading-the-mind-of-the-AI-robot/wiki/THE-INTEGRAT-AI-PROBLEM-SET---PHONEME-RECOGNITION)
 
 [The INTEGRAT Software](https://github.com/prof-nussbaum/INTEGRAT-reading-the-mind-of-the-AI-robot/wiki/THE-INTEGRAT-SOFTWARE)
@@ -21,15 +25,8 @@ The reason INTEGRAT was created was to teach researchers how to read the robot m
 [INTEGRAT Patents (now expired)](https://github.com/prof-nussbaum/INTEGRAT-reading-the-mind-of-the-AI-robot/wiki/INTEGRAT-Patents-(now-expired))
 
 
-US Patent 5749066 –
 
-Question: IS THE TRAINING DATA GOOD AND CAN THE CLASSIFIER BE USED AS A CODEC?
 
-AI robots can be finicky about the actual examples selected to be used for training. Giving too many of one kind of example can have a negative impact on the resulting decision maker, as can the introduction of misleading data examples (either accidentally or maliciously). Sometimes, a training set can be obviously bad, and other times, only after the AI is trained, can the human expert see that something has gone wrong.
-
-Independent Claims 1 and 7 - Provide a friendly user interface to present all stages of creating the training set to the eyes and ears of the human expert to see if they can spot any problems noted above.
-
-Independent Claim 3 – Let the human expert see if the AI can be used as a codec. In other words, if the AI can identify the correct decision, then we can work backwards through the AI layers to recreate an exemplary feature set. We can then create the original data (somewhat distorted and simplified perhaps) from those features – with sufficient information for a human expert to use that to identify the correct decision.
 
 US Patent 5864803
 
