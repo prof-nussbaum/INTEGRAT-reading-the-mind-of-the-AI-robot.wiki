@@ -20,26 +20,17 @@ INTEGRAT teaches researchers how to answer the following critical "robot mind-re
 
 [Is the training set as a whole any good?](https://github.com/prof-nussbaum/INTEGRAT-reading-the-mind-of-the-AI-robot/wiki/Question:-IS-THE-TRAINING-DATA-GOOD-AND-CAN-THE-CLASSIFIER-BE-USED-AS-A-CODEC%3F)
 
+[Will it work in the field?](https://github.com/prof-nussbaum/INTEGRAT-reading-the-mind-of-the-AI-robot/wiki/Question:-WILL-THE-ROBOT-FUNCTION-JUST-AS-WELL-WHEN-THE-DATA-SEGMENTATION,-FEATURE-EXTRACTION,-AND-DECISION-IDENTIFIER-ARE-FULLY-AUTOMATED%3F)
+
+
+
+Additional topics in this Wiki include:
+
 [The INTEGRAT Training Example - Phoneme Recognition](https://github.com/prof-nussbaum/INTEGRAT-reading-the-mind-of-the-AI-robot/wiki/THE-INTEGRAT-AI-PROBLEM-SET---PHONEME-RECOGNITION)
 
 [The INTEGRAT Software](https://github.com/prof-nussbaum/INTEGRAT-reading-the-mind-of-the-AI-robot/wiki/THE-INTEGRAT-SOFTWARE)
 
 [INTEGRAT Patents (now expired)](https://github.com/prof-nussbaum/INTEGRAT-reading-the-mind-of-the-AI-robot/wiki/INTEGRAT-Patents-(now-expired))
-
-
-
-
-
-US Patent 5864803
-
-Question: HOW CAN WE ASSIGN MORE THAN ONE CORRECT CLASSIFICATION WHEN EXPERTS CANNOT AGREE?
-
-Because data sets can be very large and continuously streaming in from many sources, AI robot creators will chop up the data into segments that can be presented to identify a decision. Sometimes different human experts will see the same data segment and identify different decisions. Similarly, sometimes a human expert will examine one data segment and come up with two possible decisions, each of which are valid. INTEGRAT accounts for this situation in all stages of the creation and testing of the data and the AI robot.
-
-Independent Claims 1 and 6 - Provide a friendly user interface to present data segments to the human expert and let them change the segmentation algorithm, or manually change a segment, if it could yield more than one decision.
-
-Independent Claims 13, 17, and 20 – Provide a mechanism whereby multiple “correct” decisions can be assigned to one data segment, as well as AI training algorithms to support this ambiguity. Finally, allow the AI robot to come up with a single “best” decision when presented with ambiguous data, while also alerting users to “second best” decisions, and so on.
-
 
 I hope these methods will help to improve the understanding by individuals and society of the capabilities and societal implications of conventional and emerging technologies, including intelligent systems.
 
