@@ -14,7 +14,7 @@ If only we could read the robot mind.
 
 The reason INTEGRAT was created was to teach researchers how to read the robot mind, using a particular AI problem set most suited to to the task. Beyond this problem set, INTEGRAT allows researchers to learn these methods and perform hands-on laboratory experiments that are extensible to many AI applications. INTEGRAT is a teaching tool.
 
-THE INTEGRAT AI PROBLEM SET - PHONEME RECOGNITION
+
 
 THE INTEGRAT SOFTWARE
 
