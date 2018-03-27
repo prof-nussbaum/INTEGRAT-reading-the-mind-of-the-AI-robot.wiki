@@ -16,12 +16,6 @@ The reason INTEGRAT was created was to teach researchers how to read the robot m
 
 THE INTEGRAT AI PROBLEM SET - PHONEME RECOGNITION
 
-All spoken languages are made up of phonemes. Phonemes are the linguistic elements, that when changed, can change one spoken word into another. All speech recognition algorithms begin with phoneme recognition, and then determine the "most likely word" that was spoken, based on the sequence of phonemes detected. 
-
-All humans who can speak and understand a particular language fluently, are by definition, experts at phoneme recognition. 
-
-For this reason, INTEGRAT focuses on phoneme recognition. By choosing this AI problem set, it is nearly guaranteed that the AI developer is also an expert decision maker (when listening to speech in their native language, and deciding what was spoken). 
-
 THE INTEGRAT SOFTWARE
 
 The INTEGRAT phoneme recognizer executable runs on Windows, and the source code is also provided. Simple example data is also provided. The example data can be used to train an artificial intelligence robot to recognize a set of four phonemes. The user can experiment with a variety of AI parameters, and work those parameters backwards to understand the internal workings of the automated classifier, reading the mind of the robot so to speak.
