@@ -18,19 +18,8 @@ The reason INTEGRAT was created was to teach researchers how to read the robot m
 
 [The INTEGRAT Software](https://github.com/prof-nussbaum/INTEGRAT-reading-the-mind-of-the-AI-robot/wiki/THE-INTEGRAT-SOFTWARE)
 
+[INTEGRAT Patents (now expired)](https://github.com/prof-nussbaum/INTEGRAT-reading-the-mind-of-the-AI-robot/wiki/INTEGRAT-Patents-(now-expired))
 
-
-US Patent 5809462 –
-
-Question: IS THE FEATURE EXTRACTION ALGORITHM GOOD AND CAN THE FEATURES BE USED AS A CODEC?
-
-All AI systems train on data from the real world gathered by sensors, but before the data can make it to the AI, it must be digitized and important features must be extracted (sometimes called data transformation). INTEGRAT allows a human expert to determine if the features extracted are suitable to train a robot to identify the correct decision.
-
-Independent Claim 1 – Provide a friendly user interface to present the features to the eyes and ears of the human expert to see if they can make the correct decisions based on the transformation features alone.
-
-Independent Claim 14 – Use that same user interface to let the human expert make sure that the data used to train one possible decision all seem similar to each other, and different from data which should yield different decisions.
-
-Independent Claim 25 – Let the human expert see if the features contain enough information to be used as a codec. In other words, if we can transform the original data into a set of features, we should be able to create original data (somewhat distorted and simplified perhaps) from the features – with sufficient information for a human expert to use that to identify the correct decision.
 
 US Patent 5749066 –
 
