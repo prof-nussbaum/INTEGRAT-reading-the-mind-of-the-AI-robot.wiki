@@ -4,7 +4,7 @@ One more aspect that can foil even the best trained AI algorithm is the field ca
 
 Segmentation is how the AI robot chops up a continuous stream of sensor data into discrete chunks which are independently classified. From this "stream of classifications" further, and more refined/abstract/advanced classifications can be determined (such as with deep learning networks, Hidden Markov Models, and linguistic analysis, etc.). If the original laboratory (in vitro) segmentation is very different from the field (in situ) parameters, the algorithms can fail even before the AI is even employed.
 
-[https://github.com/prof-nussbaum/INTEGRAT-reading-the-mind-of-the-AI-robot/wiki](Wiki Home Page)
+[Wiki Home Page](https://github.com/prof-nussbaum/INTEGRAT-reading-the-mind-of-the-AI-robot/wiki)
 
 Additional details can be found in a patent which describes several novel, non-obvious techniques to examine this issue. See US Patent 5867816:
 
