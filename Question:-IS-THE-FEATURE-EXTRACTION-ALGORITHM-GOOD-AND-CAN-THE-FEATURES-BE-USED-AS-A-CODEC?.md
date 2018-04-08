@@ -8,7 +8,7 @@ INTEGRAT, back in the 1990's, presented a number of unique, novel, and non-obvio
 
 Visualization was used to quickly discern similarity in many-dimension space. Feature numerical values are represented as ordered vectors drawn in false-colors and shown with rows representing the same vector dimension, and columns representing the same vector data sample. Columns of vectors are placed side by side and visually compared - sometimes comparing similarly classified data, and sometimes comparing differently classified data.
 
-For example, in Figure 5 below, the AI developer would be looking for visual similarity between vectors from the same classification, and differences between vectors of different classifications.
+For example, in Figure 5 below, the AI developer would be looking for visual similarity between vectors from the same classification, and differences between vectors of different classifications. If thin vertical slices represent moments in time (or training / testing samples) then clearly some bear greater similarity than others do. If this presents a consistent problem, then the feature extraction algorithm may need to be changed, or the set of examples used for training may have to be limited to those whose features are more consistent.
 
 ![Figure 5 - Vector Visualization](https://github.com/prof-nussbaum/INTEGRAT-reading-the-mind-of-the-AI-robot/blob/master/Demonstration%20and%20Instructions/VISUAL5.BMP)
 Figure 5
