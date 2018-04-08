@@ -19,7 +19,9 @@ For example, if a variety of features of an electrocardiogram (EKG/ECG heart mon
 
 If the expert can't tell, then the quality of the extracted features is called into question.
 
-So as described in the aforementioned patent:
+[https://github.com/prof-nussbaum/INTEGRAT-reading-the-mind-of-the-AI-robot/wiki](Wiki Home Page)
+
+Additional details as described in the aforementioned patent:
 
 All AI systems train on data from the real world gathered by sensors, but before the data can make it to the AI, it must be digitized and important features must be extracted (sometimes called data transformation). INTEGRAT allows a human expert to determine if the features extracted are suitable to train a robot to identify the correct decision.
 
