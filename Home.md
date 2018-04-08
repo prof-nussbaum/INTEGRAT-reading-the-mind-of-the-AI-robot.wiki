@@ -22,7 +22,7 @@ INTEGRAT teaches researchers how to answer the following critical "robot mind-re
 
 [Will it work in the field?](https://github.com/prof-nussbaum/INTEGRAT-reading-the-mind-of-the-AI-robot/wiki/Question:-WILL-THE-ROBOT-FUNCTION-JUST-AS-WELL-WHEN-THE-DATA-SEGMENTATION,-FEATURE-EXTRACTION,-AND-DECISION-IDENTIFIER-ARE-FULLY-AUTOMATED%3F)
 
-[What if automatic segmentation chunks data that could have more than one classification?](https://github.com/prof-nussbaum/INTEGRAT-reading-the-mind-of-the-AI-robot/wiki/Question:-HOW-CAN-WE-ASSIGN-MORE-THAN-ONE-CORRECT-CLASSIFICATION-WHEN-EXPERTS-CANNOT-AGREE%3F)
+[What if an ambiguous example can have more than one correct classification?](https://github.com/prof-nussbaum/INTEGRAT-reading-the-mind-of-the-AI-robot/wiki/Question:-HOW-CAN-WE-ASSIGN-MORE-THAN-ONE-CORRECT-CLASSIFICATION-WHEN-EXPERTS-CANNOT-AGREE%3F)
 
 [What is the robot doing at this moment?](https://github.com/prof-nussbaum/INTEGRAT-reading-the-mind-of-the-AI-robot/wiki/What-is-the-Robot-Doing-Right-Now%3F)
 
