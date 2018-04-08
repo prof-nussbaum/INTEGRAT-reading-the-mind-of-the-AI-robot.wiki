@@ -4,9 +4,9 @@ One more aspect that can foil even the best trained AI algorithm is the field ca
 
 Segmentation is how the AI robot chops up a continuous stream of sensor data into discrete chunks which are independently classified. From this "stream of classifications" further, and more refined/abstract/advanced classifications can be determined (such as with deep learning networks, Hidden Markov Models, and linguistic analysis, etc.). If the original laboratory (in vitro) segmentation is very different from the field (in situ) parameters, the algorithms can fail even before the AI is even employed.
 
-INTEGRAT described several novel, non-obvious techniques to examine this issue, as described in US Patent 5867816:
+[https://github.com/prof-nussbaum/INTEGRAT-reading-the-mind-of-the-AI-robot/wiki](Wiki Home Page)
 
-Question: WILL THE ROBOT FUNCTION JUST AS WELL WHEN THE DATA SEGMENTATION, FEATURE EXTRACTION, AND DECISION IDENTIFIER ARE FULLY AUTOMATED?
+Additional details can be found in a patent which describes several novel, non-obvious techniques to examine this issue. See US Patent 5867816:
 
 The AI Robot is not useful if it requires a human expert to accompany the device when it is deployed in the field for day to day use. The robot must work on its own. Nevertheless, a quality assurance mechanism is required that makes the robot demonstrate it is working in “fully automatic” mode while a human expert grades it on the decisions the AI has made.
 
