@@ -8,6 +8,11 @@ INTEGRAT, back in the 1990's, presented a number of unique, novel, and non-obvio
 
 Visualization was used to quickly discern similarity in many-dimension space. Feature numerical values are represented as ordered vectors drawn in false-colors and shown with rows representing the same vector dimension, and columns representing the same vector data sample. Columns of vectors are placed side by side and visually compared - sometimes comparing similarly classified data, and sometimes comparing differently classified data.
 
+For example, in Figure 5 below, the AI developer would be looking for visual similarity between vectors from the same classification, and differences between vectors of different classifications.
+
+![Figure 5 - Vector Visualization](https://github.com/prof-nussbaum/INTEGRAT-reading-the-mind-of-the-AI-robot/blob/master/Demonstration%20and%20Instructions/VISUAL5.BMP)
+Figure 5
+
 The INTEGRAT patent goes beyond visualization and examines the possibility of the feature extraction algorithm being used as a CODEC. In other words, if we can encode the important aspects of raw data into a more salient set of features, then it is it often possible to decode those feature vectors back into some raw data form. If it is possible, can the human expert then use that decoded data to correctly perform classification? 
 
 For example, if a variety of features of an electrocardiogram (EKG/ECG heart monitor) are being used to determine if a patient is having a heart attack, then there must be a feature extraction algorithm which encodes the raw EKG data into the important features (shapes, dimensions, and variations of heart rhythms). Those features should be able to be displayed as false-color vectors, and there should be a clear distinction between differently classified data (and a clear similarity between similarly classified data). This encompasses the visualization aspects. Using the same example for EKG and the CODEC test for good data, if the extracted EKG features are converted back into a raw heart rhythm signal (albeit possibly simplified due to losses in the feature extraction algorithms) then the human expert should be able to examine those decoded EKG graphs (or perhaps, stethoscope audio of the beating heart) and still tell when the patient was having a heart attack.
