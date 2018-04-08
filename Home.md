@@ -32,7 +32,7 @@ Additional topics in this Wiki include:
 
 [INTEGRAT Patents (now expired)](https://github.com/prof-nussbaum/INTEGRAT-reading-the-mind-of-the-AI-robot/wiki/INTEGRAT-Patents-(now-expired))
 
-[https://github.com/prof-nussbaum/INTEGRAT-reading-the-mind-of-the-AI-robot/wiki/What-is-the-Robot-Doing-Right-Now%3F](What is the Robot Doing RIght Now?)
+[What is the Robot Doing Right Now?](https://github.com/prof-nussbaum/INTEGRAT-reading-the-mind-of-the-AI-robot/wiki/What-is-the-Robot-Doing-Right-Now%3F)
 
 I hope these methods will help to improve the understanding by individuals and society of the capabilities and societal implications of conventional and emerging technologies, including intelligent systems.
 
