@@ -12,9 +12,11 @@ It is with regard to this last item, segmentation, that a problem was found by t
 
 In a common example, the human expert may say "this example could be classified as A or as B" or in another common example, the human expert may say "this example shows a good transition between class A and class B." These examples are often chosen to be removed from the training set by the researcher, so as not to "poison" the data presented to the AI - but this also skews the performance measures of the resulting AI algorithm (should these examples be left out of the testing data?)
 
-For this reason, INTEGRAT proposed a novel and non-obvious method to include these "multiply classified" examples into the training data set, and also present multiple classifications during testing and field use of the robot, as described in the following US Patent 5864803:
+For this reason, INTEGRAT proposed a novel and non-obvious method to include these "multiply classified" examples into the training data set, and also present multiple classifications during testing and field use of the robot, as described in the US Patent 5864803.
 
-Question: HOW CAN WE ASSIGN MORE THAN ONE CORRECT CLASSIFICATION WHEN EXPERTS CANNOT AGREE?
+[Wiki Home Page](https://github.com/prof-nussbaum/INTEGRAT-reading-the-mind-of-the-AI-robot/wiki)
+
+Patent 5864803 answers the question: HOW CAN WE ASSIGN MORE THAN ONE CORRECT CLASSIFICATION WHEN EXPERTS CANNOT AGREE?
 
 Because data sets can be very large and continuously streaming in from many sources, AI robot creators will chop up the data into segments that can be presented to identify a decision. Sometimes different human experts will see the same data segment and identify different decisions. Similarly, sometimes a human expert will examine one data segment and come up with two possible decisions, each of which are valid. INTEGRAT accounts for this situation in all stages of the creation and testing of the data and the AI robot.
 
