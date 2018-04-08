@@ -14,7 +14,9 @@ For example, if an AI is trained on the above poorly designed EKG experiment, an
 
 If all the human expert can discern is that one is an infant and one is a grown adult, then the quality of the training set of data may need to be called into question.
 
-As the aforementioned patent describes:
+[https://github.com/prof-nussbaum/INTEGRAT-reading-the-mind-of-the-AI-robot/wiki](Wiki Home Page)
+
+Additional details as described in the aforementioned patent:
 
 AI robots can be finicky about the actual examples selected to be used for training. Giving too many of one kind of example can have a negative impact on the resulting decision maker, as can the introduction of misleading data examples (either accidentally or maliciously). Sometimes, a training set can be obviously bad, and other times, only after the AI is trained, can the human expert see that something has gone wrong.
 
